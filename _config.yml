@@ -1,0 +1,7 @@
+title: Garage gym build
+description: Power rack, lat tower and a thin concrete slab. One builder's notes.
+theme: jekyll-theme-primer
+# Served at https://diegozuluaga.dev/garage-gym/ (diegozuluaga-router passes it through to GitHub Pages),
+# so canonical and theme links use the public address.
+url: "https://diegozuluaga.dev"
+baseurl: "/garage-gym"
