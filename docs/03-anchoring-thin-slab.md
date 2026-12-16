@@ -16,8 +16,7 @@ Drilling concrete makes fine silica dust, which is harmful to breathe. Wear a du
 
 Do this before you buy anchors. I did it after, and had to return anchors I could not use.
 
-![The 5 inch wedge anchor I first planned to use, held next to the drill bit](../photos/05-first-plan-wedge-anchor.jpg)
-
+<a class="photo" href="../photos/05-first-plan-wedge-anchor.jpg" title="Open full size"><img src="../photos/05-first-plan-wedge-anchor.jpg" alt="The 5 inch wedge anchor I first planned to use, held next to the drill bit"></a>
 *My first plan: a 5 in wedge anchor, held next to the bit. My slab turned out too thin for it.*
 
 - **Check it is not post-tensioned.** Post-tensioned slabs have steel cables under tension inside them, and drilling into one is dangerous. Signs include a "post-tension" stamp or sign near the garage door, and round patches along the slab edge. If you see any, stop and ask a pro. [Common guidance; my house is old and showed none of these signs.]
@@ -45,8 +44,7 @@ What I found for 3/8 in anchors: [Maker, from each anchor's ESR]
 
 I went with **Hilti KH-EZ 3/8 x 2-1/8 in, carbon steel**, one in each of the 12 holes.
 
-![Pack of Hilti KH-EZ 3/8 x 2-1/8 inch concrete screw anchors](../photos/06-hilti-kh-ez-anchors.jpg)
-
+<a class="photo" href="../photos/06-hilti-kh-ez-anchors.jpg" title="Open full size"><img src="../photos/06-hilti-kh-ez-anchors.jpg" alt="Pack of Hilti KH-EZ 3/8 x 2-1/8 inch concrete screw anchors"></a>
 The KH-EZ numbers, from ESR-3027 Table 1 for the 3/8 in size at 1-5/8 in deep: [Maker]
 
 - Drill bit: 3/8 in.
@@ -68,8 +66,7 @@ Anchor capacities in the reports depend on concrete strength, cracking, and dist
 
 ## Step 3: install
 
-![The rack's foot plate with its three anchor holes](../photos/04-foot-plate-holes.jpg)
-
+<a class="photo" href="../photos/04-foot-plate-holes.jpg" title="Open full size"><img src="../photos/04-foot-plate-holes.jpg" alt="The rack's foot plate with its three anchor holes"></a>
 1. Assemble the rack, square it, and tighten its frame bolts. Put it in place with every foot flat on the concrete (see [chapter 2](02-floor-mats-and-slope.md)).
 2. Mark the drill depth on the bit with tape. Hilti's listed hole is 1/4 in deeper than the screw goes into the concrete (a 1-7/8 in hole for 1-5/8 in). My screws go about 1-7/8 in, so I aimed for about 2-1/8 in into the concrete. Measured from the bit's tip, that is 2-1/8 in plus the foot plate thickness, roughly 2-3/8 to 2-1/2 in. Hold the anchor next to the bit to check. [Maker numbers, my arithmetic] On a thin slab, do not go deeper than you need: drilling close to the bottom can break concrete off the underside.
 3. Drill square to the slab's surface through each foot hole. Hilti requires holes perpendicular to the surface. [Maker] On a sloped floor, that means square to the concrete, not to a level.

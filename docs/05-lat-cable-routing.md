@@ -24,16 +24,14 @@ The manual describes the cables in words, but its drawing does not show how the 
 5. From the middle pulley, run the cable **over the top of the arm**, in the open, to the **front pulley**, so it drops into the front pulley's groove from above.
 6. Down from the front pulley to the lat bar.
 
-![The lat cable running over the top of the arm toward the front pulley](../photos/10-cable-over-top-of-arm.jpg)
-
+<a class="photo" href="../photos/10-cable-over-top-of-arm.jpg" title="Open full size"><img src="../photos/10-cable-over-top-of-arm.jpg" alt="The lat cable running over the top of the arm toward the front pulley"></a>
 *The thin black cable runs along the top of the arm, in the open, above the bolt heads.*
 
 ## What went wrong first
 
 My first route ran the cable inside the arm's tube from the middle pulley to the front pulley. Just before the front pulley, the cable rubbed on the edge of the slot that the pulley sits in, and it started scraping the coating off. [On site]
 
-![The front pulley sitting in a narrow slot in the arm](../photos/09-front-pulley-slot.jpg)
-
+<a class="photo" href="../photos/09-front-pulley-slot.jpg" title="Open full size"><img src="../photos/09-front-pulley-slot.jpg" alt="The front pulley sitting in a narrow slot in the arm"></a>
 A cable rubbing on steel wears through. At least one owner review I read described a shredded cable from rubbing, which Titan replaced under warranty. [Owner review, not Maker]
 
 ## Low cable

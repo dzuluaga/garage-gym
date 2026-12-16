@@ -6,8 +6,7 @@ Garage floors usually slope toward the door so water drains out. Check yours bef
 
 Mine slopes along the rack's depth (front to back). With the phone laid along that direction, my level app showed about 0.6 degrees on the axis it labels "y". Other spots felt closer to 1 degree. [On site] Ignore the other bubble in the picture; it measures the other direction.
 
-![Phone level app reading 0.6 degrees along the rack's depth](../photos/03-floor-slope-level-app.jpg)
-
+<a class="photo" href="../photos/03-floor-slope-level-app.jpg" title="Open full size"><img src="../photos/03-floor-slope-level-app.jpg" alt="Phone level app reading 0.6 degrees along the rack's depth"></a>
 Over the rack's 27 in depth, 1 degree is a little under 1/2 in of drop. [On site, my arithmetic: 27 x tan(1°) ≈ 0.47 in]
 
 ### What I decided: no shims, keep the lean
@@ -22,8 +21,7 @@ If your slope is much steeper than mine, or the rack visibly leans, ask the rack
 
 I laid 3/4 in rubber stall mats, then cut a square out of the mat under each rack foot so the foot sits directly on the concrete.
 
-![A rack foot sitting on bare concrete inside a square cut in the mat](../photos/02-foot-in-mat-cutout.jpg)
-
+<a class="photo" href="../photos/02-foot-in-mat-cutout.jpg" title="Open full size"><img src="../photos/02-foot-in-mat-cutout.jpg" alt="A rack foot sitting on bare concrete inside a square cut in the mat"></a>
 Why I did it this way: [On site, my reasoning]
 
 - An anchor clamps the foot down. If there is rubber between the foot and the concrete, the rubber squashes over time and the anchors loosen.

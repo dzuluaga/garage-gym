@@ -1,7 +1,6 @@
 # Garage gym build: power rack, lat tower and a thin concrete slab
 
-![The finished rack and lat tower](photos/01-final-result.jpg)
-
+<a class="photo" href="photos/01-final-result.jpg" title="Open full size"><img src="photos/01-final-result.jpg" alt="The finished rack and lat tower"></a>
 This is how I turned one side of an old garage into a strength training corner. It covers the gear I picked, the mats, a sloped floor, bolting a rack into a slab that turned out to be only about 3.5 inches thick, and fitting a lat tower whose cable would not run the way I expected.
 
 I wrote it because I could not find most of this in one place, and two parts cost me real time: finding an anchor that is rated for a thin slab, and routing the lat cable over the top pulleys. If you are about to do something similar, I hope it saves you a few evenings.

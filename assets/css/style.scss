@@ -1,0 +1,32 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Photos: show at a sensible size, keep aspect ratio, centered. Click opens the full-size file. */
+.markdown-body a.photo { display: block; text-align: center; margin: 1.25em 0; }
+.markdown-body a.photo img {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 480px;
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+
+/* Diagrams (SVG): full column width so labels stay readable, never wider than the source. */
+.markdown-body img[src$=".svg"] {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25em auto;
+}
+
+/* Captions written as an italic line right after a photo. */
+.markdown-body a.photo + p > em:only-child,
+.markdown-body p:has(> a.photo) + p > em:only-child { display: block; text-align: center; color: #57606a; font-size: 0.9em; }
+
+@media (max-width: 600px) {
+  .markdown-body a.photo img { max-height: 60vh; }
+}
