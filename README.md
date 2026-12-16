@@ -58,4 +58,4 @@ The most useful diagram is the [over-the-top lat cable route](diagrams/lat-cable
 
 ## License
 
-© 2026 Diego Zuluaga. Text, diagrams and photos are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can share and adapt them, even commercially, as long as you credit Diego Zuluaga and link to the license. See [LICENSE](LICENSE).
+© 2026 Diego Zuluaga. Text, diagrams and photos are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can share and adapt them, even commercially, as long as you credit Diego Zuluaga and link to the license. See [LICENSE](https://github.com/dzuluaga/garage-gym/blob/main/LICENSE).
