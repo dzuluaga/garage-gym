@@ -1,6 +1,11 @@
 # 4. Mounting the lat tower
 
-<a class="photo" href="../photos/11-lat-tower-installed.jpg" title="Open full size"><img src="../photos/11-lat-tower-installed.jpg" alt="Looking up at the top corner of the rack, with the lat tower's top arm and pulleys"></a>
+<a class="photo" href="../photos/10-cable-over-top-of-arm.jpg" title="Open full size"><img src="../photos/10-cable-over-top-of-arm.jpg" alt="The finished lat tower setup: the lat cable running over the top of the arm toward the front pulley"></a>
+
+*The finished setup: the lat cable runs over the top of the arm, in the open, from the middle pulley to the front pulley. The full route is in [chapter 5](05-lat-cable-routing.md).*
+
+![Lat cable, side view: the cable runs over the top of the arm from the middle wheel to the front wheel](../diagrams/lat-cable-over-top.svg)
+
 The lat tower bolts to the rack's rear uprights. The base and the guide rods go at the back, the top arm runs forward over the rack, and the plates hang behind the rack.
 
 ## Before you start
@@ -14,6 +19,7 @@ The lat tower bolts to the rack's rear uprights. The base and the guide rods go 
 Titan sells this tower for both its T-3 and X-3 racks. [Maker] It comes with M16 bolts and metal sleeves. The sleeves are sized for 1 in holes (as on the X-3). [Maker, parts list] The T-3's holes are 11/16 in, so the sleeves do not fit. [Maker for the hole size, On site for the fit]
 
 <a class="photo" href="../photos/07-lat-tower-bolt-and-sleeve.jpg" title="Open full size"><img src="../photos/07-lat-tower-bolt-and-sleeve.jpg" alt="An M16 bolt from the lat tower with its sleeve"></a>
+
 Without the sleeves, the bolts are too long: the nut runs out of thread before it clamps. [On site] Two ways around it that I considered:
 
 - Put a short spacer tube on the outside, between the nut and the upright, to take up the extra length.
@@ -23,12 +29,17 @@ Without the sleeves, the bolts are too long: the nut runs out of thread before i
 
 Whichever you choose: do not load the tower until every nut is fully threaded on, with the bolt sticking out past it.
 
+<a class="photo" href="../photos/11-lat-tower-installed.jpg" title="Open full size"><img src="../photos/11-lat-tower-installed.jpg" alt="Looking up at the top corner of the rack, with the lat tower's top arm and pulleys"></a>
+
+*The top corner of the rack, looking up: the lat tower's top arm and pulleys bolted on.*
+
 ## Tools
 
 - A 24 mm wrench for the M16 nuts. A 15/16 in wrench was too small and a 1 in wrench was too loose. [On site]
 - In the tight spots, a ratchet did not fit. A combination wrench (open end on one side, ring on the other) did. [On site]
 
 <a class="photo" href="../photos/08-lat-tower-base.jpg" title="Open full size"><img src="../photos/08-lat-tower-base.jpg" alt="The base of the lat tower behind the rack, with the plate holder and guide rods"></a>
+
 ## Order I would follow next time
 
 1. Fit the base and the guide rods to the rear uprights, bolts finger tight.
